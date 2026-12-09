@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="ru" class="dark">
+<html lang="uk" class="dark">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FitPulse - Фитнес и Похудение</title>
+    <title>FitPulse - Фітнес та Схуднення</title>
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -122,7 +122,7 @@
                     </div>
                     <div>
                         <span class="text-xl font-bold bg-gradient-to-r from-white via-slate-200 to-brand-500 bg-clip-text text-transparent">FitPulse</span>
-                        <span class="text-xs block text-slate-400 -mt-1 font-medium">Фитнес & Здоровье</span>
+                        <span class="text-xs block text-slate-400 -mt-1 font-medium">Фітнес & Здоров'я</span>
                     </div>
                 </div>
 
@@ -132,26 +132,26 @@
                         <i class="fa-solid fa-chart-pie mr-2"></i>Дашборд
                     </button>
                     <button onclick="switchTab('calculator')" id="nav-calculator" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/50 transition-all duration-200">
-                        <i class="fa-solid fa-calculator mr-2"></i>Калькулятор ИМТ/КБЖУ
+                        <i class="fa-solid fa-calculator mr-2"></i>Калькулятор ІМТ/КБЖВ
                     </button>
                     <button onclick="switchTab('workouts')" id="nav-workouts" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/50 transition-all duration-200">
-                        <i class="fa-solid fa-dumbbell mr-2"></i>Тренировки & Таймер
+                        <i class="fa-solid fa-dumbbell mr-2"></i>Тренування & Таймер
                     </button>
                     <button onclick="switchTab('recipes')" id="nav-recipes" class="nav-btn px-3 py-2 rounded-lg text-sm font-medium text-slate-400 hover:text-white hover:bg-slate-800/50 transition-all duration-200">
-                        <i class="fa-solid fa-utensils mr-2"></i>Рецепты
+                        <i class="fa-solid fa-utensils mr-2"></i>Рецепти
                     </button>
                 </nav>
 
                 <!-- Quick Action Button (Desktop) -->
                 <div class="hidden md:flex items-center space-x-3">
                     <button onclick="openAddMealModal()" class="bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-slate-950 font-semibold px-4 py-2 rounded-xl text-sm transition-all shadow-md shadow-brand-500/20 active:scale-95 flex items-center gap-2">
-                        <i class="fa-solid fa-plus"></i> Добавить блюдо
+                        <i class="fa-solid fa-plus"></i> Додати страву
                     </button>
                 </div>
 
                 <!-- Mobile Burger Button (Top Right) -->
                 <div class="flex md:hidden items-center">
-                    <button type="button" onclick="toggleMobileMenu()" id="mobile-menu-btn" aria-label="Открыть меню" aria-expanded="false" class="w-10 h-10 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition active:scale-95">
+                    <button type="button" onclick="toggleMobileMenu()" id="mobile-menu-btn" aria-label="Відкрити меню" aria-expanded="false" class="w-10 h-10 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 flex items-center justify-center transition active:scale-95">
                         <i id="mobile-menu-icon" class="fa-solid fa-bars text-lg"></i>
                     </button>
                 </div>
@@ -165,17 +165,17 @@
                     <i class="fa-solid fa-chart-pie w-4 text-center"></i> Дашборд
                 </button>
                 <button onclick="switchTab('calculator'); closeMobileMenu();" id="mnav-calculator" class="mnav-btn w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 flex items-center gap-2.5 transition">
-                    <i class="fa-solid fa-calculator w-4 text-center"></i> Калькулятор ИМТ/КБЖУ
+                    <i class="fa-solid fa-calculator w-4 text-center"></i> Калькулятор ІМТ/КБЖВ
                 </button>
                 <button onclick="switchTab('workouts'); closeMobileMenu();" id="mnav-workouts" class="mnav-btn w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 flex items-center gap-2.5 transition">
-                    <i class="fa-solid fa-dumbbell w-4 text-center"></i> Тренировки & Таймер
+                    <i class="fa-solid fa-dumbbell w-4 text-center"></i> Тренування & Таймер
                 </button>
                 <button onclick="switchTab('recipes'); closeMobileMenu();" id="mnav-recipes" class="mnav-btn w-full text-left px-3.5 py-2.5 rounded-xl text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/50 flex items-center gap-2.5 transition">
-                    <i class="fa-solid fa-utensils w-4 text-center"></i> Рецепты
+                    <i class="fa-solid fa-utensils w-4 text-center"></i> Рецепти
                 </button>
                 <div class="pt-2">
                     <button onclick="closeMobileMenu(); openAddMealModal();" class="w-full bg-gradient-to-r from-brand-500 to-brand-600 hover:from-brand-600 hover:to-brand-700 text-slate-950 font-semibold px-4 py-2.5 rounded-xl text-sm transition-all shadow-md shadow-brand-500/20 active:scale-95 flex items-center justify-center gap-2">
-                        <i class="fa-solid fa-plus"></i> Добавить блюдо
+                        <i class="fa-solid fa-plus"></i> Додати страву
                     </button>
                 </div>
             </div>
@@ -192,14 +192,14 @@
                 <!-- Calories Card -->
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition-all">
                     <div class="flex justify-between items-start mb-3">
-                        <span class="text-slate-400 text-sm font-medium">Калории (Съедено)</span>
+                        <span class="text-slate-400 text-sm font-medium">Калорії (З'їдено)</span>
                         <div class="w-9 h-9 rounded-xl bg-orange-500/10 text-orange-400 flex items-center justify-center">
                             <i class="fa-solid fa-fire"></i>
                         </div>
                     </div>
                     <div class="flex items-baseline justify-between">
                         <div class="text-2xl sm:text-3xl font-extrabold" id="dash-cal-consumed">0 <span class="text-sm font-normal text-slate-400">ккал</span></div>
-                        <div class="text-xs text-slate-400">из <span id="dash-cal-target">2000</span> ккал</div>
+                        <div class="text-xs text-slate-400">із <span id="dash-cal-target">2000</span> ккал</div>
                     </div>
                     <div class="w-full bg-slate-800 rounded-full h-2 mt-3 overflow-hidden">
                         <div id="dash-cal-bar" class="bg-gradient-to-r from-orange-500 to-amber-400 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
@@ -209,14 +209,14 @@
                 <!-- Water Card -->
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition-all">
                     <div class="flex justify-between items-start mb-3">
-                        <span class="text-slate-400 text-sm font-medium">Водный баланс</span>
+                        <span class="text-slate-400 text-sm font-medium">Водний баланс</span>
                         <div class="w-9 h-9 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center">
                             <i class="fa-solid fa-droplet"></i>
                         </div>
                     </div>
                     <div class="flex items-baseline justify-between">
                         <div class="text-2xl sm:text-3xl font-extrabold" id="dash-water-amount">0 <span class="text-sm font-normal text-slate-400">мл</span></div>
-                        <div class="text-xs text-slate-400">Цель: <span id="dash-water-target">2500</span> мл</div>
+                        <div class="text-xs text-slate-400">Ціль: <span id="dash-water-target">2500</span> мл</div>
                     </div>
                     <div class="w-full bg-slate-800 rounded-full h-2 mt-3 overflow-hidden">
                         <div id="dash-water-bar" class="bg-gradient-to-r from-cyan-500 to-blue-500 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
@@ -226,14 +226,14 @@
                 <!-- Steps Card -->
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition-all">
                     <div class="flex justify-between items-start mb-3">
-                        <span class="text-slate-400 text-sm font-medium">Шаги за день</span>
+                        <span class="text-slate-400 text-sm font-medium">Кроки за день</span>
                         <div class="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center">
                             <i class="fa-solid fa-shoe-prints"></i>
                         </div>
                     </div>
                     <div class="flex items-baseline justify-between">
                         <div class="text-2xl sm:text-3xl font-extrabold" id="dash-steps">0</div>
-                        <button onclick="addStepsPrompt()" class="text-xs text-brand-500 hover:underline"><i class="fa-solid fa-pen"></i> изм.</button>
+                        <button onclick="addStepsPrompt()" class="text-xs text-brand-500 hover:underline"><i class="fa-solid fa-pen"></i> змінити</button>
                     </div>
                     <div class="w-full bg-slate-800 rounded-full h-2 mt-3 overflow-hidden">
                         <div id="dash-steps-bar" class="bg-gradient-to-r from-emerald-500 to-teal-400 h-2 rounded-full transition-all duration-500" style="width: 0%"></div>
@@ -243,7 +243,7 @@
                 <!-- Burned Calories -->
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition-all">
                     <div class="flex justify-between items-start mb-3">
-                        <span class="text-slate-400 text-sm font-medium">Сожжено (Спорт)</span>
+                        <span class="text-slate-400 text-sm font-medium">Спалено (Спорт)</span>
                         <div class="w-9 h-9 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center">
                             <i class="fa-solid fa-heart-pulse"></i>
                         </div>
@@ -251,11 +251,11 @@
                     <div class="flex items-baseline justify-between gap-2">
                         <div class="text-2xl sm:text-3xl font-extrabold" id="dash-burned">0 <span class="text-sm font-normal text-slate-400">ккал</span></div>
                         <div class="flex items-center gap-2 shrink-0">
-                            <button onclick="addBurnedCaloriesPrompt()" class="text-xs text-purple-400 hover:underline"><i class="fa-solid fa-plus"></i> доб.</button>
-                            <button onclick="resetBurnedCalories()" title="Сбросить сожжённые калории" class="text-xs text-slate-400 hover:text-rose-400 transition"><i class="fa-solid fa-rotate-left"></i> сбр.</button>
+                            <button onclick="addBurnedCaloriesPrompt()" class="text-xs text-purple-400 hover:underline"><i class="fa-solid fa-plus"></i> дод.</button>
+                            <button onclick="resetBurnedCalories()" title="Скинути спалені калорії" class="text-xs text-slate-400 hover:text-rose-400 transition"><i class="fa-solid fa-rotate-left"></i> ск.</button>
                         </div>
                     </div>
-                    <p class="text-xs text-slate-500 mt-3">Чистый дефицит: <span id="dash-net-deficit" class="text-slate-300 font-medium">0</span> ккал</p>
+                    <p class="text-xs text-slate-500 mt-3">Чистий баланс: <span id="dash-net-deficit" class="text-slate-300 font-medium">0</span> ккал</p>
                 </div>
             </div>
 
@@ -267,10 +267,10 @@
                     <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
                         <div class="flex items-center justify-between mb-4">
                             <h3 class="text-lg font-bold flex items-center gap-2">
-                                <i class="fa-solid fa-chart-pie text-brand-500"></i> Макронутриенты (БЖУ)
+                                <i class="fa-solid fa-chart-pie text-brand-500"></i> Макронутрієнти (БЖВ)
                             </h3>
                             <button onclick="openAddMealModal()" class="text-xs text-brand-500 hover:text-brand-400 font-semibold flex items-center gap-1">
-                                <i class="fa-solid fa-plus"></i> Приём пищи
+                                <i class="fa-solid fa-plus"></i> Прийом їжі
                             </button>
                         </div>
 
@@ -279,7 +279,7 @@
                             <!-- Protein -->
                             <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
                                 <div class="flex justify-between text-xs font-semibold mb-1">
-                                    <span class="text-cyan-400">Белки</span>
+                                    <span class="text-cyan-400">Білки</span>
                                     <span id="macro-p-text" class="text-slate-300">0 / 120г</span>
                                 </div>
                                 <div class="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
@@ -289,7 +289,7 @@
                             <!-- Fats -->
                             <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
                                 <div class="flex justify-between text-xs font-semibold mb-1">
-                                    <span class="text-amber-400">Жиры</span>
+                                    <span class="text-amber-400">Жири</span>
                                     <span id="macro-f-text" class="text-slate-300">0 / 60г</span>
                                 </div>
                                 <div class="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
@@ -299,7 +299,7 @@
                             <!-- Carbs -->
                             <div class="bg-slate-950 p-4 rounded-xl border border-slate-800">
                                 <div class="flex justify-between text-xs font-semibold mb-1">
-                                    <span class="text-purple-400">Углеводы</span>
+                                    <span class="text-purple-400">Вуглеводи</span>
                                     <span id="macro-c-text" class="text-slate-300">0 / 220г</span>
                                 </div>
                                 <div class="w-full bg-slate-800 rounded-full h-2 overflow-hidden">
@@ -309,11 +309,11 @@
                         </div>
 
                         <!-- Meals Log List -->
-                        <h4 class="text-sm font-semibold text-slate-400 mb-3">Дневник питания за сегодня</h4>
+                        <h4 class="text-sm font-semibold text-slate-400 mb-3">Щоденник харчування за сьогодні</h4>
                         <div id="meals-list" class="space-y-2 max-h-60 overflow-y-auto pr-1">
                             <!-- Populated dynamically -->
                             <div class="text-center py-6 text-slate-500 text-sm">
-                                Приёмы пищи ещё не добавлены. Нажмите «Добавить блюдо».
+                                Прийоми їжі ще не додані. Натисніть «Додати страву».
                             </div>
                         </div>
                     </div>
@@ -324,7 +324,7 @@
                     <div>
                         <div class="flex items-center justify-between mb-4">
                             <h3 class="text-lg font-bold flex items-center gap-2">
-                                <i class="fa-solid fa-glass-water text-cyan-400"></i> Контроль воды
+                                <i class="fa-solid fa-glass-water text-cyan-400"></i> Контроль води
                             </h3>
                             <span class="text-xs px-2.5 py-1 rounded-full bg-cyan-500/10 text-cyan-400 font-semibold" id="water-percent">0%</span>
                         </div>
@@ -350,7 +350,7 @@
                             </button>
                         </div>
                         <button onclick="resetWater()" class="w-full text-xs text-slate-500 hover:text-slate-400 py-1 transition text-center">
-                            Сбросить дневную норму воды
+                            Скинути денну норму води
                         </button>
                     </div>
                 </div>
@@ -361,76 +361,76 @@
         <section id="tab-calculator" class="tab-content hidden space-y-6">
             <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
                 <div class="max-w-3xl mx-auto">
-                    <h2 class="text-2xl font-bold mb-2 text-center text-white">Калькулятор ИМТ, BMR и нормы КБЖУ</h2>
-                    <p class="text-slate-400 text-center text-sm mb-8">Узнайте ваш индекс массы тела, базовый метаболизм и персональную норму калорий для вашей цели.</p>
+                    <h2 class="text-2xl font-bold mb-2 text-center text-white">Калькулятор ІМТ, BMR та норми КБЖВ</h2>
+                    <p class="text-slate-400 text-center text-sm mb-8">Дізнайтеся ваш індекс маси тіла, базовий метаболізм і персональну норму калорій для вашої мети.</p>
 
                     <form id="calc-form" class="grid grid-cols-1 md:grid-cols-2 gap-6" onsubmit="event.preventDefault(); calculateMetrics();">
                         <!-- Gender -->
                         <div class="col-span-1 md:col-span-2">
-                            <label class="block text-sm font-medium text-slate-300 mb-2">Пол</label>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Стать</label>
                             <div class="grid grid-cols-2 gap-4">
                                 <button type="button" onclick="setGender('male')" id="gender-male" class="gender-btn py-3 border border-brand-500 bg-brand-500/10 text-brand-400 rounded-xl font-semibold flex items-center justify-center gap-2 transition">
-                                    <i class="fa-solid fa-mars text-lg"></i> Мужской
+                                    <i class="fa-solid fa-mars text-lg"></i> Чоловіча
                                 </button>
                                 <button type="button" onclick="setGender('female')" id="gender-female" class="gender-btn py-3 border border-slate-700 bg-slate-950 text-slate-400 rounded-xl font-semibold flex items-center justify-center gap-2 transition">
-                                    <i class="fa-solid fa-venus text-lg"></i> Женский
+                                    <i class="fa-solid fa-venus text-lg"></i> Жіноча
                                 </button>
                             </div>
                         </div>
 
                         <!-- Age -->
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-2">Возраст (лет)</label>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Вік (років)</label>
                             <input type="number" id="calc-age" value="25" min="12" max="99" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition">
                         </div>
 
                         <!-- Height -->
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-2">Рост (см)</label>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Зріст (см)</label>
                             <input type="number" id="calc-height" value="175" min="100" max="230" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition">
                         </div>
 
                         <!-- Weight -->
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-2">Текущий вес (кг)</label>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Поточна вага (кг)</label>
                             <input type="number" id="calc-weight" value="75" min="30" max="250" step="0.1" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition">
                         </div>
 
                         <!-- Activity Level -->
                         <div>
-                            <label class="block text-sm font-medium text-slate-300 mb-2">Уровень активности</label>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Рівень активності</label>
                             <select id="calc-activity" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-brand-500 transition">
-                                <option value="1.2">Сидячий образ жизни</option>
-                                <option value="1.375" selected>Умеренные тренировки (1-3 раза в неделю)</option>
-                                <option value="1.55">Средняя активность (3-5 раз в неделю)</option>
-                                <option value="1.725">Высокая активность (6-7 раз в неделю)</option>
-                                <option value="1.9">Экстремальный спорт / Физическая работа</option>
+                                <option value="1.2">Сидячий спосіб життя</option>
+                                <option value="1.375" selected>Помірні тренування (1–3 рази на тиждень)</option>
+                                <option value="1.55">Середня активність (3–5 разів на тиждень)</option>
+                                <option value="1.725">Висока активність (6–7 разів на тиждень)</option>
+                                <option value="1.9">Екстремальний спорт / Фізична робота</option>
                             </select>
                         </div>
 
                         <!-- Goal -->
                         <div class="col-span-1 md:col-span-2">
-                            <label class="block text-sm font-medium text-slate-300 mb-2">Главная цель</label>
+                            <label class="block text-sm font-medium text-slate-300 mb-2">Головна мета</label>
                             <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
                                 <label class="border border-slate-800 bg-slate-950 rounded-xl p-3 flex items-center gap-3 cursor-pointer hover:border-slate-700">
                                     <input type="radio" name="calc-goal" value="loss" checked class="text-brand-500 focus:ring-brand-500">
                                     <div>
-                                        <div class="font-semibold text-sm">Сброс веса</div>
-                                        <div class="text-xs text-slate-400">Дефицит ~15-20%</div>
+                                        <div class="font-semibold text-sm">Зниження ваги</div>
+                                        <div class="text-xs text-slate-400">Дефіцит ~15–20%</div>
                                     </div>
                                 </label>
                                 <label class="border border-slate-800 bg-slate-950 rounded-xl p-3 flex items-center gap-3 cursor-pointer hover:border-slate-700">
                                     <input type="radio" name="calc-goal" value="maintain" class="text-brand-500 focus:ring-brand-500">
                                     <div>
-                                        <div class="font-semibold text-sm">Поддержание</div>
-                                        <div class="text-xs text-slate-400">Сохранить баланс</div>
+                                        <div class="font-semibold text-sm">Підтримання</div>
+                                        <div class="text-xs text-slate-400">Зберегти баланс</div>
                                     </div>
                                 </label>
                                 <label class="border border-slate-800 bg-slate-950 rounded-xl p-3 flex items-center gap-3 cursor-pointer hover:border-slate-700">
                                     <input type="radio" name="calc-goal" value="gain" class="text-brand-500 focus:ring-brand-500">
                                     <div>
-                                        <div class="font-semibold text-sm">Набор массы</div>
-                                        <div class="text-xs text-slate-400">Профицит ~10-15%</div>
+                                        <div class="font-semibold text-sm">Набір маси</div>
+                                        <div class="text-xs text-slate-400">Профіцит ~10–15%</div>
                                     </div>
                                 </label>
                             </div>
@@ -438,7 +438,7 @@
 
                         <div class="col-span-1 md:col-span-2 mt-2">
                             <button type="submit" class="w-full bg-gradient-to-r from-brand-500 to-accent-cyan hover:from-brand-600 hover:to-accent-cyan/90 text-slate-950 font-bold py-3.5 rounded-xl transition shadow-lg shadow-brand-500/20 active:scale-[0.99]">
-                                Рассчитать показатели
+                                Розрахувати показники
                             </button>
                         </div>
                     </form>
@@ -448,45 +448,45 @@
                         <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                             <!-- BMI Card -->
                             <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 text-center">
-                                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Индекс Массы Тела (ИМТ)</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Індекс Маси Тіла (ІМТ)</span>
                                 <div id="res-bmi" class="text-3xl font-extrabold text-brand-500 my-2">24.5</div>
                                 <span id="res-bmi-status" class="inline-block px-3 py-1 rounded-full text-xs font-semibold bg-emerald-500/10 text-emerald-400">Норма</span>
                             </div>
 
                             <!-- BMR Card -->
                             <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 text-center">
-                                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Базовый Метаболизм (BMR)</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Базовий Метаболізм (BMR)</span>
                                 <div id="res-bmr" class="text-3xl font-extrabold text-accent-cyan my-2">1720</div>
-                                <span class="text-xs text-slate-400">ккал/день (покой)</span>
+                                <span class="text-xs text-slate-400">ккал/день (спокій)</span>
                             </div>
 
                             <!-- Target Calories Card -->
                             <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800 text-center">
-                                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Рекомендуемая норма</span>
+                                <span class="text-xs text-slate-400 uppercase tracking-wider font-semibold">Рекомендована норма</span>
                                 <div id="res-target-cal" class="text-3xl font-extrabold text-amber-400 my-2">2050</div>
-                                <span class="text-xs text-slate-400">ккал/день для цели</span>
+                                <span class="text-xs text-slate-400">ккал/день для мети</span>
                             </div>
                         </div>
 
                         <!-- Macro Target Breakdown -->
                         <div class="bg-slate-950 p-5 rounded-2xl border border-slate-800">
-                            <h4 class="text-sm font-semibold text-slate-300 mb-4 text-center">Рекомендуемое суточное БЖУ</h4>
+                            <h4 class="text-sm font-semibold text-slate-300 mb-4 text-center">Рекомендоване добове БЖВ</h4>
                             <div class="grid grid-cols-3 gap-4 text-center">
                                 <div>
-                                    <span class="text-xs text-slate-400">Белки</span>
+                                    <span class="text-xs text-slate-400">Білки</span>
                                     <div id="res-protein" class="text-xl font-bold text-cyan-400 mt-1">125г</div>
                                 </div>
                                 <div>
-                                    <span class="text-xs text-slate-400">Жиры</span>
+                                    <span class="text-xs text-slate-400">Жири</span>
                                     <div id="res-fats" class="text-xl font-bold text-amber-400 mt-1">65г</div>
                                 </div>
                                 <div>
-                                    <span class="text-xs text-slate-400">Углеводы</span>
+                                    <span class="text-xs text-slate-400">Вуглеводи</span>
                                     <div id="res-carbs" class="text-xl font-bold text-purple-400 mt-1">240г</div>
                                 </div>
                             </div>
                             <button onclick="applyCalculatedGoals()" class="w-full mt-5 bg-slate-800 hover:bg-slate-700 text-brand-400 border border-brand-500/30 font-semibold py-2.5 rounded-xl text-sm transition">
-                                <i class="fa-solid fa-check mr-2"></i> Применить эти цели к Дашборду
+                                <i class="fa-solid fa-check mr-2"></i> Застосувати ці цілі до Дашборду
                             </button>
                         </div>
                     </div>
@@ -500,39 +500,39 @@
                 <!-- Pre-built Workout Programs (2 cols) -->
                 <div class="lg:col-span-2 space-y-4">
                     <h2 class="text-xl font-bold text-white flex items-center gap-2">
-                        <i class="fa-solid fa-fire-flame-curved text-brand-500"></i> Программы тренировок
+                        <i class="fa-solid fa-fire-flame-curved text-brand-500"></i> Програми тренувань
                     </h2>
 
                     <!-- Program 1: Home Beginner -->
                     <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
                             <div>
-                                <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-semibold">Новичок</span>
-                                <h3 class="text-lg font-bold text-white mt-1">Домашний фитнес (Без инвентаря)</h3>
+                                <span class="px-2.5 py-0.5 rounded-md bg-emerald-500/10 text-emerald-400 text-xs font-semibold">Новачок</span>
+                                <h3 class="text-lg font-bold text-white mt-1">Домашній фітнес (Без інвентарю)</h3>
                             </div>
-                            <span class="text-xs text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 25 мин • ~180 ккал</span>
+                            <span class="text-xs text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 25 хв • ~180 ккал</span>
                         </div>
-                        <p class="text-xs text-slate-400 mb-4">Комплексная разминка и проработка всех основных групп мышц собственного веса.</p>
+                        <p class="text-xs text-slate-400 mb-4">Комплексна розминка та опрацювання всіх основних груп м'язів із власною вагою.</p>
                         <div class="space-y-2 text-xs text-slate-300 mb-4">
                             <div class="flex justify-between border-b border-slate-800 pb-1">
-                                <span>1. Приседания</span>
-                                <span class="text-slate-400">3 подхода x 15 раз</span>
+                                <span>1. Присідання</span>
+                                <span class="text-slate-400">3 підходи x 15 разів</span>
                             </div>
                             <div class="flex justify-between border-b border-slate-800 pb-1">
-                                <span>2. Отжимания (с колен или классика)</span>
-                                <span class="text-slate-400">3 подхода x 10 раз</span>
+                                <span>2. Віджимання (з колін або класичні)</span>
+                                <span class="text-slate-400">3 підходи x 10 разів</span>
                             </div>
                             <div class="flex justify-between border-b border-slate-800 pb-1">
-                                <span>3. Ягодичный мостик</span>
-                                <span class="text-slate-400">3 подхода x 20 раз</span>
+                                <span>3. Сідничний місток</span>
+                                <span class="text-slate-400">3 підходи x 20 разів</span>
                             </div>
                             <div class="flex justify-between pb-1">
                                 <span>4. Планка</span>
-                                <span class="text-slate-400">3 подхода x 40 сек</span>
+                                <span class="text-slate-400">3 підходи x 40 сек</span>
                             </div>
                         </div>
-                        <button onclick="logWorkout('Домашний фитнес', 180)" class="w-full bg-slate-800 hover:bg-brand-500 hover:text-slate-950 text-brand-400 font-semibold py-2 rounded-xl text-xs transition">
-                            Завершить тренировку (+180 ккал)
+                        <button onclick="logWorkout('Домашній фітнес', 180)" class="w-full bg-slate-800 hover:bg-brand-500 hover:text-slate-950 text-brand-400 font-semibold py-2 rounded-xl text-xs transition">
+                            Завершити тренування (+180 ккал)
                         </button>
                     </div>
 
@@ -540,32 +540,32 @@
                     <div class="bg-slate-900 border border-slate-800 rounded-2xl p-5 hover:border-slate-700 transition">
                         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-3">
                             <div>
-                                <span class="px-2.5 py-0.5 rounded-md bg-orange-500/10 text-orange-400 text-xs font-semibold">Жиросжигание</span>
-                                <h3 class="text-lg font-bold text-white mt-1">HIIT Кардио интенсив</h3>
+                                <span class="px-2.5 py-0.5 rounded-md bg-orange-500/10 text-orange-400 text-xs font-semibold">Жироспалювання</span>
+                                <h3 class="text-lg font-bold text-white mt-1">HIIT Кардіо інтенсив</h3>
                             </div>
-                            <span class="text-xs text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 20 мин • ~280 ккал</span>
+                            <span class="text-xs text-slate-400"><i class="fa-regular fa-clock mr-1"></i> 20 хв • ~280 ккал</span>
                         </div>
-                        <p class="text-xs text-slate-400 mb-4">Высокоинтенсивный интервальный тренинг для максимального сжигания калорий.</p>
+                        <p class="text-xs text-slate-400 mb-4">Високоінтенсивний інтервальний тренінг для максимального спалювання калорій.</p>
                         <div class="space-y-2 text-xs text-slate-300 mb-4">
                             <div class="flex justify-between border-b border-slate-800 pb-1">
-                                <span>1. Джампинг Джек (Jumping Jacks)</span>
-                                <span class="text-slate-400">45 сек работа / 15 сек отдых</span>
+                                <span>1. Джампінг Джек (Jumping Jacks)</span>
+                                <span class="text-slate-400">45 сек робота / 15 сек відпочинок</span>
                             </div>
                             <div class="flex justify-between border-b border-slate-800 pb-1">
-                                <span>2. Бёрпи (Burpees)</span>
-                                <span class="text-slate-400">45 сек работа / 15 сек отдых</span>
+                                <span>2. Берпі (Burpees)</span>
+                                <span class="text-slate-400">45 сек робота / 15 сек відпочинок</span>
                             </div>
                             <div class="flex justify-between border-b border-slate-800 pb-1">
-                                <span>3. Бег на месте с высоким подъемом колена</span>
-                                <span class="text-slate-400">45 сек работа / 15 сек отдых</span>
+                                <span>3. Біг на місці з високим підйомом колін</span>
+                                <span class="text-slate-400">45 сек робота / 15 сек відпочинок</span>
                             </div>
                             <div class="flex justify-between pb-1">
-                                <span>4. Скалолаз (Mountain Climbers)</span>
-                                <span class="text-slate-400">45 сек работа / 15 сек отдых</span>
+                                <span>4. Скелелаз (Mountain Climbers)</span>
+                                <span class="text-slate-400">45 сек робота / 15 сек відпочинок</span>
                             </div>
                         </div>
-                        <button onclick="logWorkout('HIIT Кардио', 280)" class="w-full bg-slate-800 hover:bg-orange-500 hover:text-slate-950 text-orange-400 font-semibold py-2 rounded-xl text-xs transition">
-                            Завершить тренировку (+280 ккал)
+                        <button onclick="logWorkout('HIIT Кардіо', 280)" class="w-full bg-slate-800 hover:bg-orange-500 hover:text-slate-950 text-orange-400 font-semibold py-2 rounded-xl text-xs transition">
+                            Завершити тренування (+280 ккал)
                         </button>
                     </div>
                 </div>
@@ -574,13 +574,13 @@
                 <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
                     <div>
                         <h2 class="text-xl font-bold text-white mb-4 flex items-center gap-2">
-                            <i class="fa-solid fa-stopwatch text-accent-cyan"></i> Интервальный Таймер
+                            <i class="fa-solid fa-stopwatch text-accent-cyan"></i> Інтервальний Таймер
                         </h2>
 
                         <!-- Mode display -->
                         <div class="text-center my-4">
                             <span id="timer-status" class="px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-emerald-500/20 text-emerald-400 border border-emerald-500/30">
-                                ГОТОВНОСТЬ
+                                ГОТОВНІСТЬ
                             </span>
                         </div>
 
@@ -592,18 +592,18 @@
                             </svg>
                             <div class="absolute text-center">
                                 <span id="timer-display" class="text-4xl font-extrabold tracking-tight font-mono">00:30</span>
-                                <span id="timer-round" class="block text-xs text-slate-400 mt-1">Раунд 1 из 8</span>
+                                <span id="timer-round" class="block text-xs text-slate-400 mt-1">Раунд 1 із 8</span>
                             </div>
                         </div>
 
                         <!-- Interval Inputs -->
                         <div class="grid grid-cols-2 gap-3 mb-6">
                             <div class="bg-slate-950 p-2.5 rounded-xl border border-slate-800 text-center">
-                                <label class="text-[10px] text-slate-400 uppercase font-semibold block">Работа (сек)</label>
+                                <label class="text-[10px] text-slate-400 uppercase font-semibold block">Робота (сек)</label>
                                 <input type="number" id="timer-work-input" value="30" min="5" max="300" class="w-full bg-transparent text-center font-bold text-white text-lg focus:outline-none">
                             </div>
                             <div class="bg-slate-950 p-2.5 rounded-xl border border-slate-800 text-center">
-                                <label class="text-[10px] text-slate-400 uppercase font-semibold block">Отдых (сек)</label>
+                                <label class="text-[10px] text-slate-400 uppercase font-semibold block">Відпочинок (сек)</label>
                                 <input type="number" id="timer-rest-input" value="10" min="5" max="300" class="w-full bg-transparent text-center font-bold text-white text-lg focus:outline-none">
                             </div>
                         </div>
@@ -616,7 +616,7 @@
                                 <i class="fa-solid fa-play"></i> Старт
                             </button>
                             <button onclick="resetTimer()" class="bg-slate-800 hover:bg-slate-700 text-slate-300 font-bold py-3 rounded-xl transition flex items-center justify-center gap-2">
-                                <i class="fa-solid fa-rotate-left"></i> Сброс
+                                <i class="fa-solid fa-rotate-left"></i> Скинути
                             </button>
                         </div>
                     </div>
@@ -629,17 +629,17 @@
             <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div>
                     <h2 class="text-xl font-bold text-white flex items-center gap-2">
-                        <i class="fa-solid fa-utensils text-amber-400"></i> Полезные рецепты
+                        <i class="fa-solid fa-utensils text-amber-400"></i> Корисні рецепти
                     </h2>
-                    <p class="text-xs text-slate-400">Сбалансированные блюда с высоким содержанием белка для снижения веса.</p>
+                    <p class="text-xs text-slate-400">Збалансовані страви з високим вмістом білка для зниження ваги.</p>
                 </div>
 
                 <!-- Category Filters -->
                 <div class="flex flex-wrap gap-2">
-                    <button onclick="filterRecipes('all', this)" class="recipe-filter active px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-500 text-slate-950">Все</button>
-                    <button onclick="filterRecipes('breakfast', this)" class="recipe-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">Завтраки</button>
-                    <button onclick="filterRecipes('lunch', this)" class="recipe-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">Обеды/Ужины</button>
-                    <button onclick="filterRecipes('snack', this)" class="recipe-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">Перекусы</button>
+                    <button onclick="filterRecipes('all', this)" class="recipe-filter active px-3 py-1.5 rounded-lg text-xs font-semibold bg-brand-500 text-slate-950">Усі</button>
+                    <button onclick="filterRecipes('breakfast', this)" class="recipe-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">Сніданки</button>
+                    <button onclick="filterRecipes('lunch', this)" class="recipe-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">Обіди/Вечері</button>
+                    <button onclick="filterRecipes('snack', this)" class="recipe-filter px-3 py-1.5 rounded-lg text-xs font-semibold bg-slate-800 text-slate-300 hover:bg-slate-700">Перекуси</button>
                 </div>
             </div>
 
@@ -658,38 +658,38 @@
                 <i class="fa-solid fa-xmark"></i>
             </button>
             <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
-                <i class="fa-solid fa-bowl-food text-brand-500"></i> Добавить приём пищи
+                <i class="fa-solid fa-bowl-food text-brand-500"></i> Додати прийом їжі
             </h3>
 
             <form onsubmit="event.preventDefault(); submitMealForm();" class="space-y-4">
                 <div>
-                    <label class="block text-xs font-medium text-slate-300 mb-1">Название блюда</label>
-                    <input type="text" id="meal-name-input" placeholder="Напр. Овсянка с ягодами" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-500">
+                    <label class="block text-xs font-medium text-slate-300 mb-1">Назва страви</label>
+                    <input type="text" id="meal-name-input" placeholder="Напр. Вівсянка з ягодами" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-500">
                 </div>
                 <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-medium text-slate-300 mb-1">Калории (ккал)</label>
+                        <label class="block text-xs font-medium text-slate-300 mb-1">Калорії (ккал)</label>
                         <input type="number" id="meal-cal-input" placeholder="350" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-500">
                     </div>
                     <div>
-                        <label class="block text-xs font-medium text-slate-300 mb-1">Белки (г)</label>
+                        <label class="block text-xs font-medium text-slate-300 mb-1">Білки (г)</label>
                         <input type="number" id="meal-p-input" placeholder="15" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-500">
                     </div>
                 </div>
                 <div class="grid grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-medium text-slate-300 mb-1">Жиры (г)</label>
+                        <label class="block text-xs font-medium text-slate-300 mb-1">Жири (г)</label>
                         <input type="number" id="meal-f-input" placeholder="8" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-500">
                     </div>
                     <div>
-                        <label class="block text-xs font-medium text-slate-300 mb-1">Углеводы (г)</label>
+                        <label class="block text-xs font-medium text-slate-300 mb-1">Вуглеводи (г)</label>
                         <input type="number" id="meal-c-input" placeholder="45" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-3 py-2 text-sm text-white focus:outline-none focus:border-brand-500">
                     </div>
                 </div>
 
                 <div class="pt-2">
                     <button type="submit" class="w-full bg-brand-500 hover:bg-brand-600 text-slate-950 font-bold py-2.5 rounded-xl transition">
-                        Сохранить в дневник
+                        Зберегти у щоденник
                     </button>
                 </div>
             </form>
@@ -724,204 +724,204 @@
         const recipesData = [
             {
                 id: 1,
-                title: 'Овсяноблин с сыром и авокадо',
+                title: 'Вівсяномлинець із сиром та авокадо',
                 category: 'breakfast',
                 cal: 380,
                 p: 22,
                 f: 16,
                 c: 35,
-                time: '12 мин',
+                time: '12 хв',
                 img: 'https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80',
-                ingredients: '40 г овсяных хлопьев, 2 яйца, 30 мл молока, 30 г твёрдого сыра, ½ авокадо, щепотка соли.',
+                ingredients: '40 г вівсяних пластівців, 2 яйця, 30 мл молока, 30 г твердого сиру, ½ авокадо, дрібка солі.',
                 steps: [
-                    'Смешайте овсяные хлопья, яйца и молоко до однородной массы, слегка посолите.',
-                    'Вылейте смесь на разогретую антипригарную сковороду и жарьте под крышкой 3–4 минуты.',
-                    'Переверните блин, на одну половину выложите тёртый сыр и ломтики авокадо, накройте второй половиной и прогрейте ещё 1–2 минуты.'
+                    'Змішайте вівсяні пластівці, яйця та молоко до однорідної маси, злегка посоліть.',
+                    'Вилийте суміш на розігріту антипригарну сковорідку та смажте під кришкою 3–4 хвилини.',
+                    'Переверніть млинець, на одну половину викладіть тертий сир і скибочки авокадо, накрийте другою половиною та прогрійте ще 1–2 хвилини.'
                 ]
             },
             {
                 id: 2,
-                title: 'Куриное филе на гриле с киноа',
+                title: 'Куряче філе на грилі з кіноа',
                 category: 'lunch',
                 cal: 450,
                 p: 42,
                 f: 10,
                 c: 48,
-                time: '25 мин',
+                time: '25 хв',
                 img: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=400&q=80',
-                ingredients: '180 г куриного филе, 60 г сухого киноа, 1 ч. л. оливкового масла, специи, лимонный сок, зелень.',
+                ingredients: '180 г курячого філе, 60 г сухого кіноа, 1 ч. л. оливкової олії, спеції, лимонний сік, зелень.',
                 steps: [
-                    'Промойте киноа, залейте водой в пропорции 1:2 и варите на слабом огне 15 минут до впитывания жидкости.',
-                    'Куриное филе натрите специями и солью, обжарьте на сковороде-гриль с каплей масла по 5–6 минут с каждой стороны до готовности.',
-                    'Подавайте филе с киноа, сбрызнув лимонным соком и посыпав зеленью.'
+                    'Промийте кіноа, залийте водою у пропорції 1:2 та варіть на слабкому вогні 15 хвилин до вбирання рідини.',
+                    'Куряче філе натріть спеціями та сіллю, обсмажте на сковорідці-гриль із краплею олії по 5–6 хвилин з кожного боку до готовності.',
+                    'Подавайте філе з кіноа, збризнувши лимонним соком та посипавши зеленню.'
                 ]
             },
             {
                 id: 3,
-                title: 'Творожно-протеиновый парфе',
+                title: 'Сирно-протеїновий парфе',
                 category: 'snack',
                 cal: 210,
                 p: 25,
                 f: 3,
                 c: 18,
-                time: '5 мин',
+                time: '5 хв',
                 img: 'https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=400&q=80',
-                ingredients: '150 г мягкого обезжиренного творога, 15 г сывороточного протеина, 80 г ягод, немного корицы.',
+                ingredients: '150 г м’якого знежиреного сиру, 15 г сироваткового протеїну, 80 г ягід, трохи кориці.',
                 steps: [
-                    'Взбейте творог с протеином и корицей до кремовой консистенции.',
-                    'Выложите массу в стакан слоями, чередуя со свежими или размороженными ягодами.'
+                    'Збийте сир із протеїном і корицею до кремової консистенції.',
+                    'Викладіть масу в склянку шарами, чергуючи зі свіжими або розмороженими ягодами.'
                 ]
             },
             {
                 id: 4,
-                title: 'Запечённый лосось с брокколи',
+                title: 'Запечений лосось із броколі',
                 category: 'lunch',
                 cal: 520,
                 p: 38,
                 f: 24,
                 c: 12,
-                time: '20 мин',
+                time: '20 хв',
                 img: 'https://images.unsplash.com/photo-1467003909585-2f8a72700288?auto=format&fit=crop&w=400&q=80',
-                ingredients: '160 г филе лосося, 150 г соцветий брокколи, 1 ч. л. оливкового масла, соль, перец, долька лимона.',
+                ingredients: '160 г філе лосося, 150 г суцвіть броколі, 1 ч. л. оливкової олії, сіль, перець, часточка лимона.',
                 steps: [
-                    'Разогрейте духовку до 190 °C.',
-                    'Выложите на форму для запекания филе лосося и брокколи, сбрызните маслом, добавьте соль, перец и лимонный сок.',
-                    'Запекайте 15–18 минут до румяной корочки на рыбе и мягкости брокколи.'
+                    'Розігрійте духовку до 190 °C.',
+                    'Викладіть у форму для запікання філе лосося та броколі, збризніть олією, додайте сіль, перець і лимонний сік.',
+                    'Запікайте 15–18 хвилин до рум’яної скоринки на рибі та м’якості броколі.'
                 ]
             },
             {
                 id: 5,
-                title: 'Омлет с шпинатом и томатами',
+                title: 'Омлет зі шпинатом і томатами',
                 category: 'breakfast',
                 cal: 290,
                 p: 20,
                 f: 18,
                 c: 6,
-                time: '10 мин',
+                time: '10 хв',
                 img: 'https://images.unsplash.com/photo-1510693206972-df098062cb71?auto=format&fit=crop&w=400&q=80',
-                ingredients: '2 яйца, 2 ст. л. молока, 50 г свежего шпината, 80 г помидоров черри, 1 ч. л. масла.',
+                ingredients: '2 яйця, 2 ст. л. молока, 50 г свіжого шпинату, 80 г помідорів чері, 1 ч. л. олії.',
                 steps: [
-                    'Нарежьте черри половинками и слегка обжарьте на сковороде с маслом вместе со шпинатом 1–2 минуты.',
-                    'Взбейте яйца с молоком и солью, влейте к овощам.',
-                    'Готовьте под крышкой на слабом огне 4–5 минут до схватывания.'
+                    'Наріжте чері половинками та злегка обсмажте на сковорідці з олією разом зі шпинатом 1–2 хвилини.',
+                    'Збийте яйця з молоком і сіллю, влийте до овочів.',
+                    'Готуйте під кришкою на слабкому вогні 4–5 хвилин до готовності.'
                 ]
             },
             {
                 id: 6,
-                title: 'Сырники в духовке без сахара',
+                title: 'Сирники в духовці без цукру',
                 category: 'breakfast',
                 cal: 310,
                 p: 28,
                 f: 8,
                 c: 30,
-                time: '20 мин',
+                time: '20 хв',
                 img: 'https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=400&q=80',
-                ingredients: '200 г творога (до 5%), 1 яйцо, 2 ст. л. рисовой или овсяной муки, ванилин, подсластитель по вкусу.',
+                ingredients: '200 г кисломолочного сиру (до 5%), 1 яйце, 2 ст. л. рисового або вівсяного борошна, ванілін, підсолоджувач за смаком.',
                 steps: [
-                    'Разомните творог вилкой, добавьте яйцо, подсластитель, ванилин и муку, перемешайте до однородности.',
-                    'Сформируйте сырники и выложите на пергамент.',
-                    'Запекайте при 180 °C около 15–18 минут до лёгкого подрумянивания.'
+                    'Розімніть сир виделкою, додайте яйце, підсолоджувач, ванілін і борошно, перемішайте до однорідності.',
+                    'Сформуйте сирники та викладіть на пергамент.',
+                    'Запікайте за температури 180 °C приблизно 15–18 хвилин до легкого підрум’янення.'
                 ]
             },
             {
                 id: 7,
-                title: 'Шакшука с цельнозерновым тостом',
+                title: 'Шакшука із цільнозерновим тостом',
                 category: 'breakfast',
                 cal: 340,
                 p: 19,
                 f: 14,
                 c: 32,
-                time: '15 мин',
+                time: '15 хв',
                 img: 'https://images.unsplash.com/photo-1590412200988-a436970781fa?auto=format&fit=crop&w=400&q=80',
-                ingredients: '2 яйца, 150 г томатов в собственном соку или свежих, ½ болгарского перца, 1 ломтик цельнозернового хлеба, зира, паприка.',
+                ingredients: '2 яйця, 150 г томатів у власному соку або свіжих, ½ болгарського перцю, 1 скибочка цільнозернового хліба, зіра, паприка.',
                 steps: [
-                    'Мелко нарежьте перец и томаты, потушите на сковороде со специями 5 минут до густого соуса.',
-                    'Сделайте в соусе два углубления, вбейте яйца, посолите, накройте крышкой и томите 5–7 минут до готовности белка.',
-                    'Подсушите тост и подавайте шакшуку горячей.'
+                    'Дрібно наріжте перець і томати, тушкуйте на сковорідці зі спеціями 5 хвилин до густого соусу.',
+                    'Зробіть у соусі два заглиблення, вбийте яйця, посоліть, накрийте кришкою та томліть 5–7 хвилин до готовності білка.',
+                    'Підсушіть тост і подавайте шакшуку гарячою.'
                 ]
             },
             {
                 id: 8,
-                title: 'Боул с тунцом, эдамаме и рисом',
+                title: 'Боул із тунцем, едамаме та рисом',
                 category: 'lunch',
                 cal: 470,
                 p: 36,
                 f: 11,
                 c: 54,
-                time: '15 мин',
+                time: '15 хв',
                 img: 'https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=400&q=80',
-                ingredients: '120 г консервированного тунца в собственном соку, 60 г сухого риса, 60 г очищенных бобов эдамаме, ½ огурца, 1 ч. л. соевого соуса.',
+                ingredients: '120 г консервованого тунця у власному соку, 60 г сухого рису, 60 г очищених бобів едамаме, ½ огірка, 1 ч. л. соєвого соусу.',
                 steps: [
-                    'Отварите рис до готовности и остудите до тёплого состояния, бобы эдамаме обдайте кипятком или отварите 3 минуты.',
-                    'Нарежьте огурец кубиками и слейте лишнюю жидкость с тунца.',
-                    'Выложите ингредиенты в миску секциями и сбрызните соевым соусом.'
+                    'Відваріть рис до готовності та остудіть до теплого стану, боби едамаме обдайте окропом або відваріть 3 хвилини.',
+                    'Наріжте огірок кубиками та злийте зайву рідину з тунця.',
+                    'Викладіть інгредієнти в миску секціями та збризніть соєвим соусом.'
                 ]
             },
             {
                 id: 9,
-                title: 'Индейка тушёная с гречкой и грибами',
+                title: 'Індичка тушкована з гречкою та грибами',
                 category: 'lunch',
                 cal: 430,
                 p: 39,
                 f: 9,
                 c: 46,
-                time: '30 мин',
+                time: '30 хв',
                 img: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80',
-                ingredients: '160 г филе грудки индейки, 60 г сухой гречки, 100 г шампиньонов, ½ луковицы, 1 ч. л. масла, соль, перец.',
+                ingredients: '160 г філе грудки індички, 60 г сухої гречки, 100 г печериць, ½ цибулини, 1 ч. л. олії, сіль, перець.',
                 steps: [
-                    'Нарежьте индейку, грибы и лук, обжарьте на сковороде с маслом 6–7 минут.',
-                    'Добавьте промытую гречку, посолите, влейте стакан воды или бульона.',
-                    'Накройте крышкой и тушите на медленном огне 18–20 минут до готовности крупы.'
+                    'Наріжте індичку, гриби та цибулю, обсмажте на сковорідці з олією 6–7 хвилин.',
+                    'Додайте промиту гречку, посоліть, влийте склянку води або бульйону.',
+                    'Накрийте кришкою та тушкуйте на повільному вогні 18–20 хвилин до готовності крупи.'
                 ]
             },
             {
                 id: 10,
-                title: 'Треска на пару с овощным рагу',
+                title: 'Тріска на пару з овочевим рагу',
                 category: 'lunch',
                 cal: 320,
                 p: 35,
                 f: 6,
                 c: 24,
-                time: '25 мин',
+                time: '25 хв',
                 img: 'https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=400&q=80',
-                ingredients: '180 г филе трески, 100 г кабачка, 80 г болгарского перца, 80 г томатов, 1 ч. л. оливкового масла, зелень, специи.',
+                ingredients: '180 г філе тріски, 100 г кабачка, 80 г болгарського перцю, 80 г томатів, 1 ч. л. оливкової олії, зелень, спеції.',
                 steps: [
-                    'Приготовьте филе трески на пару или в пароварке 12–15 минут с солью и травами.',
-                    'Нарежьте кабачок, перец и томаты кубиками и потушите с маслом и минимальным количеством воды 10 минут.',
-                    'Подавайте рыбу вместе с овощным рагу и свежей зеленью.'
+                    'Приготуйте філе тріски на пару або в пароварці 12–15 хвилин із сіллю та травами.',
+                    'Наріжте кабачок, перець і томати кубиками та тушкуйте з олією і мінімальною кількістю води 10 хвилин.',
+                    'Подавайте рибу разом з овочевим рагу та свіжою зеленню.'
                 ]
             },
             {
                 id: 11,
-                title: 'Чиа-пудинг на миндальном молоке',
+                title: 'Чіа-пудинг на мигдальному молоці',
                 category: 'snack',
                 cal: 230,
                 p: 9,
                 f: 12,
                 c: 21,
-                time: '5 мин',
+                time: '5 хв',
                 img: 'https://images.unsplash.com/photo-1541658016709-82535e94bc69?auto=format&fit=crop&w=400&q=80',
-                ingredients: '25 г семян чиа, 150 мл несладкого миндального молока, ½ ч. л. мёда или сиропа, ягоды для подачи.',
+                ingredients: '25 г насіння чіа, 150 мл несолодкого мигдального молока, ½ ч. л. меду або сиропу, ягоди для подачі.',
                 steps: [
-                    'Смешайте семена чиа с миндальным молоком и подсластителем, хорошо перемешайте.',
-                    'Оставьте на 5 минут и перемешайте повторно, чтобы семена не слиплись, затем уберите в холодильник минимум на 1–2 часа (или до загустения).',
-                    'Перед подачей украсьте ягодами.'
+                    'Змішайте насіння чіа з мигдальним молоком і підсолоджувачем, добре перемішайте.',
+                    'Залиште на 5 хвилин і перемішайте повторно, щоб насіння не злиплося, потім приберіть у холодильник мінімум на 1–2 години (або до загустіння).',
+                    'Перед подачею прикрасьте ягодами.'
                 ]
             },
             {
                 id: 12,
-                title: 'Хлебцы с хумусом и огурцом',
+                title: 'Хлібці з хумусом та огірком',
                 category: 'snack',
                 cal: 185,
                 p: 8,
                 f: 7,
                 c: 22,
-                time: '3 мин',
+                time: '3 хв',
                 img: 'https://images.unsplash.com/photo-1541519227354-08fa5d50c44d?auto=format&fit=crop&w=400&q=80',
-                ingredients: '3 цельнозерновых хлебца, 60 г классического хумуса, ½ свежего огурца, кунжут или зелень.',
+                ingredients: '3 цільнозернових хлібці, 60 г класичного хумусу, ½ свіжого огірка, кунжут або зелень.',
                 steps: [
-                    'Намажьте хумус ровным слоем на хлебцы.',
-                    'Нарежьте огурец тонкими кружочками или слайсами, выложите сверху и присыпьте кунжутом.'
+                    'Намажте хумус рівним шаром на хлібці.',
+                    'Наріжте огірок тонкими кружальцями або слайсами, викладіть зверху та присипте кунжутом.'
                 ]
             }
         ];
@@ -1068,13 +1068,13 @@
             // Meals List
             const listEl = document.getElementById('meals-list');
             if (state.today.meals.length === 0) {
-                listEl.innerHTML = `<div class="text-center py-6 text-slate-500 text-sm">Приёмы пищи ещё не добавлены. Нажмите «Добавить блюдо».</div>`;
+                listEl.innerHTML = `<div class="text-center py-6 text-slate-500 text-sm">Прийоми їжі ще не додані. Натисніть «Додати страву».</div>`;
             } else {
                 listEl.innerHTML = state.today.meals.map((m, idx) => `
                     <div class="flex items-center justify-between p-3 bg-slate-950 rounded-xl border border-slate-800/80 text-xs">
                         <div>
                             <div class="font-semibold text-slate-200">${m.name}</div>
-                            <div class="text-slate-400 font-mono mt-0.5">${m.cal} ккал • Б:${m.p}г Ж:${m.f}г У:${m.c}г</div>
+                            <div class="text-slate-400 font-mono mt-0.5">${m.cal} ккал • Б:${m.p}г Ж:${m.f}г В:${m.c}г</div>
                         </div>
                         <button onclick="removeMeal(${idx})" class="text-slate-500 hover:text-rose-400 p-1">
                             <i class="fa-solid fa-trash-can"></i>
@@ -1096,14 +1096,14 @@
 
         // STEPS & BURNED PROMPTS
         function addStepsPrompt() {
-            const val = prompt("Введите количество пройденных шагов:", state.today.steps);
+            const val = prompt("Введіть кількість пройдених кроків:", state.today.steps);
             if (val !== null && !isNaN(val)) {
                 state.today.steps = parseInt(val, 10);
                 renderDashboard();
             }
         }
         function addBurnedCaloriesPrompt() {
-            const val = prompt("Сожжено калорий на тренировке:", "200");
+            const val = prompt("Спалено калорій на тренуванні:", "200");
             if (val !== null && !isNaN(val)) {
                 state.today.burnedCal += parseInt(val, 10);
                 renderDashboard();
@@ -1182,9 +1182,9 @@
 
             let bmiStatus = 'Норма';
             let bmiClass = 'bg-emerald-500/10 text-emerald-400';
-            if (bmi < 18.5) { bmiStatus = 'Дефицит веса'; bmiClass = 'bg-amber-500/10 text-amber-400'; }
-            else if (bmi >= 25 && bmi < 29.9) { bmiStatus = 'Избыточный вес'; bmiClass = 'bg-amber-500/10 text-amber-400'; }
-            else if (bmi >= 30) { bmiStatus = 'Ожирение'; bmiClass = 'bg-rose-500/10 text-rose-400'; }
+            if (bmi < 18.5) { bmiStatus = 'Дефіцит ваги'; bmiClass = 'bg-amber-500/10 text-amber-400'; }
+            else if (bmi >= 25 && bmi < 29.9) { bmiStatus = 'Надмірна вага'; bmiClass = 'bg-amber-500/10 text-amber-400'; }
+            else if (bmi >= 30) { bmiStatus = 'Ожиріння'; bmiClass = 'bg-rose-500/10 text-rose-400'; }
 
             const bmiStatusEl = document.getElementById('res-bmi-status');
             bmiStatusEl.innerText = bmiStatus;
@@ -1232,7 +1232,7 @@
         function logWorkout(title, calBurned) {
             state.today.burnedCal += calBurned;
             renderDashboard();
-            alert(`Отличная работа! Тренировка «${title}» записана (+${calBurned} ккал).`);
+            alert(`Чудова робота! Тренування «${title}» записано (+${calBurned} ккал).`);
         }
 
         // INTERVAL TIMER LOGIC
@@ -1272,7 +1272,7 @@
                         currentRound++;
                         if (currentRound > totalRounds) {
                             resetTimer();
-                            alert("Отличная работа! Интервальная тренировка завершена!");
+                            alert("Чудова робота! Інтервальне тренування завершено!");
                             return;
                         }
                         timeLeft = workSec;
@@ -1299,7 +1299,7 @@
             const mins = Math.floor(timeLeft / 60);
             const secs = timeLeft % 60;
             document.getElementById('timer-display').innerText = `${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
-            document.getElementById('timer-round').innerText = `Раунд ${currentRound} из ${totalRounds}`;
+            document.getElementById('timer-round').innerText = `Раунд ${currentRound} із ${totalRounds}`;
 
             const statusEl = document.getElementById('timer-status');
             const circle = document.getElementById('timer-progress-circle');
@@ -1309,11 +1309,11 @@
             circle.style.strokeDashoffset = 552 - progress;
 
             if (timerMode === 'work') {
-                statusEl.innerText = "РАБОТА!";
+                statusEl.innerText = "РОБОТА!";
                 statusEl.className = "px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-brand-500/20 text-brand-400 border border-brand-500/30";
                 circle.style.stroke = "#22c55e";
             } else {
-                statusEl.innerText = "ОТДЫХ";
+                statusEl.innerText = "ВІДПОЧИНОК";
                 statusEl.className = "px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-widest bg-cyan-500/20 text-cyan-400 border border-cyan-500/30";
                 circle.style.stroke = "#06b6d4";
             }
@@ -1350,20 +1350,20 @@
                             <div class="flex flex-wrap items-center gap-2.5 text-xs text-slate-400 mb-3">
                                 <span class="text-orange-400 font-semibold">${r.cal} ккал</span>
                                 <span>•</span>
-                                <span>Белок: ${r.p}г</span>
+                                <span>Білок: ${r.p}г</span>
                                 <span>•</span>
-                                <span>Жиры: ${r.f}г</span>
+                                <span>Жири: ${r.f}г</span>
                                 <span>•</span>
-                                <span>Угл: ${r.c}г</span>
+                                <span>Вугл: ${r.c}г</span>
                             </div>
 
                             <div id="recipe-details-${r.id}" class="hidden mt-3 pt-3 border-t border-slate-800 space-y-2.5 text-xs text-slate-300">
                                 <div>
-                                    <span class="font-semibold text-amber-400 block mb-0.5"><i class="fa-solid fa-basket-shopping mr-1"></i> Ингредиенты:</span>
+                                    <span class="font-semibold text-amber-400 block mb-0.5"><i class="fa-solid fa-basket-shopping mr-1"></i> Інгредієнти:</span>
                                     <p class="text-slate-400 leading-relaxed">${r.ingredients}</p>
                                 </div>
                                 <div>
-                                    <span class="font-semibold text-brand-400 block mb-1"><i class="fa-solid fa-list-ol mr-1"></i> Приготовление:</span>
+                                    <span class="font-semibold text-brand-400 block mb-1"><i class="fa-solid fa-list-ol mr-1"></i> Приготування:</span>
                                     <ol class="list-decimal list-inside space-y-1 text-slate-300 leading-relaxed">
                                         ${r.steps.map(step => `<li>${step}</li>`).join('')}
                                     </ol>
@@ -1376,7 +1376,7 @@
                             <i class="fa-solid fa-book-open text-amber-400"></i> <span>Рецепт</span>
                         </button>
                         <button type="button" onclick="addRecipeToMeals('${r.title}', ${r.cal}, ${r.p}, ${r.f}, ${r.c})" class="flex-1 bg-slate-800 hover:bg-slate-700 text-brand-400 font-semibold py-2 px-3 rounded-xl text-xs transition flex items-center justify-center gap-1.5">
-                            <i class="fa-solid fa-plus"></i> В дневник
+                            <i class="fa-solid fa-plus"></i> У щоденник
                         </button>
                     </div>
                 </div>
@@ -1393,7 +1393,7 @@
             if (btnElement) {
                 const label = btnElement.querySelector('span');
                 if (label) {
-                    label.innerText = willOpen ? 'Скрыть' : 'Рецепт';
+                    label.innerText = willOpen ? 'Сховати' : 'Рецепт';
                 }
                 btnElement.classList.toggle('border-amber-500/50', willOpen);
             }
@@ -1415,7 +1415,7 @@
             state.today.fat += f;
             state.today.carbs += c;
             renderDashboard();
-            alert(`Рецепт «${name}» успешно добавлен в ваш дневник!`);
+            alert(`Рецепт «${name}» успішно додано до вашого щоденника!`);
         }
     </script>
 </body>
